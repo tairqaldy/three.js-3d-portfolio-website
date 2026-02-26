@@ -12,7 +12,7 @@ const Footer = () => {
                 <img src="/assets/github.svg" alt="github" className='w-1/2 h-1/2' onClick={() => window.open('https://github.com/tairqaldy', '_blank')}/>
             </div>
             <div className='social-icon'>
-                <img src="/assets/linkedin.svg" alt="lindkedin" className='w-1/2 h-1/2' onClick={() => window.open('https://www.linkedin.com/in/tair-kaldybayev-922198312/', '_blank')}/>
+                <img src="/assets/linkedin.svg" alt="lindkedin" className='w-1/2 h-1/2' onClick={() => window.open('https://www.linkedin.com/in/tairkaldybayev/', '_blank')}/>
             </div>
             <div className='social-icon'>
                 <img src="/assets/instagram.svg" alt="instagram" className='w-1/2 h-1/2' onClick={() => window.open('https://www.instagram.com/tairqaldy/', '_blank')}/>

@@ -441,7 +441,7 @@ I'm a developer who believes in learning by building. This portfolio is just one
 
 🌐 **Where to find me:**
 - 📺 [YouTube](https://youtube.com/@tairqaldy) - Dev Lock-In Streaming Series
-- 💼 [LinkedIn](https://www.linkedin.com/in/tair-kaldybayev-922198312/) - Professional stuff
+- 💼 [LinkedIn](https://www.linkedin.com/in/tairkaldybayev/) - Professional stuff
 - 📧 [Email](mailto:taircaldy.yt@gmail.com) - Reach out anytime
 - 🌐 [Portfolio](https://tairkaldybayev.vercel.app/) - Check production website
 
